@@ -14,7 +14,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Welcomehhhh</title>
+    <title>Welcome</title>
     <style>
         body { font-family: Arial; background-color: #fffbe6; text-align: center; padding-top: 60px; }
         h2 { color: green; }
