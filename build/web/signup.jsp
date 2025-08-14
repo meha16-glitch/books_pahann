@@ -13,9 +13,7 @@
         body { font-family: Arial;
                background-color: #f2f2f2;
                text-align: center; 
-               padding-top: 50px; 
-
-        
+               padding-top: 50px;  
         }
         
         form { display: inline-block;
@@ -24,6 +22,7 @@
                background: white;
                border-radius: 10px;
                box-shadow: 0 0 10px #ccc; }
+        
         input { margin: 10px 0;
                 padding: 10px;
                 width: 250px; 
@@ -35,9 +34,11 @@
                  border: none; 
                  border-radius:5px; 
                  cursor: pointer; }
+        
     </style>
 </head>
 <body>
+   
     <h2>Signup</h2>
     <form action="SignupServlet" method="post">
         <input type="text" name="name" placeholder="Full Name" required><br>
@@ -46,6 +47,7 @@
         <input type="password" name="password" placeholder="Password" required><br>
         <button type="submit">Register</button><br>
         <a href="login.jsp">Already have an account? Login</a>
+   
     </form>
 </body>
 </html>

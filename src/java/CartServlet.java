@@ -32,14 +32,11 @@ public class CartServlet extends HttpServlet {
         book.put("bookId", bookId);
         book.put("title", title);
         book.put("price", price);
-
       
         cart.add(book);
-
      
         session.setAttribute("cart", cart);
 
-      
         response.sendRedirect("cart.jsp");
     }
 }

@@ -19,7 +19,7 @@
         body {
             font-family: Arial, sans-serif;
             background-color: #f8f8f8;
-            padding: 40px;
+            margin: 0;
             text-align: center;
         }
         table {
@@ -61,7 +61,7 @@
         .navbar {
             background-color: #333;
             overflow: hidden;
-            padding: 12px 0;
+            padding: 10px 20px;
         }
         .navbar a {
             color: white;
@@ -84,6 +84,7 @@
 <body>
     <div class="navbar">
         <a href="home.jsp">🏠 Home</a>
+        <a href="about.jsp">📖 About</a>
         <a href="cart.jsp">🛒 Cart</a>
         <a href="logout.jsp">🔓 Logout</a>      
     

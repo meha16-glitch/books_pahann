@@ -14,7 +14,7 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import jakarta.servlet.http.HttpSession;
 
-// ✅ Book class (you must have this class in your project)
+// Book class (you must have this class in your project)
 class Book {
     private String title;
     private double price;

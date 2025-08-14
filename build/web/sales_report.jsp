@@ -62,7 +62,8 @@
     <canvas id="salesChart" width="800" height="400"></canvas>
 
     <a class="btn" href="staff_dashboard.jsp">⬅ Back to Dashboard</a>
-
+<button onclick="window.print()">🖨️ Export to PDF</button>
+    <button onclick="exportToExcel()">📤 Export to Excel</button>
     <script>
         const ctx = document.getElementById('salesChart').getContext('2d');
         const chart = new Chart(ctx, {
